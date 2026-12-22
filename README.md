@@ -1,2 +1,34 @@
 # RTL-to-GDSII-OpenROAD-ALU
 RTL-to-GDSII implementation of a simple ALU using OpenROAD Flow Scripts
+RTL-to-GDSII-OpenROAD-ALU/
+│
+├── README.md
+│
+├── 01_Simulation/
+│   ├── README.md
+│   ├── testbench/
+│   └── screenshots/
+│
+├── 02_Synthesis/
+│   ├── README.md
+│   ├── reports/
+│   └── screenshots/
+│
+├── 03_Floorplanning/
+│   ├── README.md
+│   ├── reports/
+│   └── screenshots/
+│
+├── 04_Global_Placement/
+│
+├── 05_Clock_Tree_Synthesis/
+│
+├── 06_Global_Routing/
+│
+├── 07_Detailed_Routing/
+│
+├── 08_GDSII_Generation/
+│
+├── RTL/
+├── Constraints/
+└── Scripts/

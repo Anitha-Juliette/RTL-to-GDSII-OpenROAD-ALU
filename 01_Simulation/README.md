@@ -79,7 +79,7 @@ tb/tb_alu8.v:54: $finish called at 20026000 (1ps)
 
 The generated VCD waveform was examined using GTKWave.
 
-![ALU8 Simulation Waveform](screenshots/waveform.png)
+![ALU8 Simulation Waveform](screenshots/sim.png)
 
 ## 6. Conclusion
 

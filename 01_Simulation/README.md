@@ -1,44 +1,86 @@
 # 01. Functional Simulation
 
-## 1. Introduction
+## 1. Objective
 
-Functional simulation is performed to verify the logical correctness of the 8-bit Arithmetic Logic Unit (ALU) before proceeding with the synthesis and physical design stages.
+To verify the functional correctness of the 8-bit registered ALU using Icarus Verilog before proceeding with the ASIC synthesis and physical design stages.
 
-The ALU is designed to perform eight arithmetic and logical operations and generate zero and carry status flags.
+## 2. Simulation Environment
 
-## 2. Design Specifications
-
-| Parameter | Specification |
+| Parameter | Details |
 |---|---|
-| Design Name | alu8 |
-| Design Type | 8-bit Arithmetic Logic Unit |
-| RTL Language | Verilog |
-| Number of Operations | 8 |
-| Status Flags | Zero and Carry |
-| Clock Period | 10 ns |
+| Design | 8-bit ALU |
+| RTL File | alu8.v |
+| Testbench | tb_alu8.v |
+| Simulator | Icarus Verilog |
+| Waveform Viewer | GTKWave |
+| Waveform Format | VCD |
 
-## 3. Verification Environment
+## 3. Commands Executed
 
-The functional verification is performed using a Verilog testbench.
+### Step 1: Navigate to the project directory
 
-The testbench applies input combinations to the ALU and checks the corresponding outputs against the expected results.
+**Command:**
 
-## 4. Testbench Verification
+```bash
+cd ~/alu8-rtl2gds
+```
 
-The following aspects are considered:
+**Purpose:**
 
-- Verification of all eight ALU operations.
-- Verification of arithmetic operations.
-- Verification of logical operations.
-- Zero flag verification.
-- Carry flag verification.
-- Reset functionality.
-- Clocked operation of the registered ALU.
+Navigate to the directory containing the RTL source and testbench files.
 
-## 5. Simulation Results
+### Step 2: Compile and execute the simulation
 
-The simulation results, waveform screenshots and verification logs will be documented in this section.
+**Command:**
+
+```bash
+iverilog -o sim.vvp tb/tb_alu8.v src/alu8.v && vvp sim.vvp
+```
+
+**Purpose:**
+
+- Compile the Verilog testbench and RTL source using Icarus Verilog.
+- Generate the simulation executable `sim.vvp`.
+- Execute the simulation using the VVP runtime.
+- Generate the VCD waveform file.
+
+### Step 3: View the simulation waveform
+
+**Command:**
+
+```bash
+gtkwave alu8.vcd
+```
+
+**Purpose:**
+
+Open the generated VCD file using GTKWave to examine the signal transitions and functional behaviour of the ALU.
+
+## 4. Simulation Results
+
+**Terminal Output:**
+
+```text
+VCD info: dumpfile alu8.vcd opened for output.
+PASS: all 2000 vectors matched
+tb/tb_alu8.v:54: $finish called at 20026000 (1ps)
+```
+
+### Verification Summary
+
+| Parameter | Result |
+|---|---:|
+| Test vectors applied | 2000 |
+| Matching vectors | 2000 |
+| Mismatches | 0 |
+| Simulation status | PASS |
+
+## 5. Simulation Waveform
+
+The generated VCD waveform was examined using GTKWave.
+
+![ALU8 Simulation Waveform](screenshots/waveform.png)
 
 ## 6. Conclusion
 
-Functional simulation is used to establish the logical correctness of the ALU RTL before proceeding to synthesis.
+The functional simulation of the 8-bit ALU was completed successfully using Icarus Verilog. All 2000 test vectors matched the expected results, with zero mismatches. The generated waveform was examined using GTKWave to observe the signal transitions.

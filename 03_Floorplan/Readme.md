@@ -58,6 +58,12 @@ Important database files:
 | 2_floorplan.sdc | Timing constraints associated with the floorplan |
 
 The `2_floorplan.odb` database was loaded in the OpenROAD GUI for physical inspection.
+```text
+openroad -gui
+```
+```text
+read_db results/sky130hd/alu8/base/2_floorplan.odb
+```
 
 ### Screenshot 1: Floorplan Layout
 
@@ -358,6 +364,13 @@ OpenROAD reported that all shapes associated with both VDD and VSS are connected
 | met4 | Yes | Yes |
 | met5 | Yes | Yes |
 | Connectivity | Passed | Passed |
+
+```text
+openroad -gui
+```
+```text
+read_db results/sky130hd/alu8/base/2_4_floorplan_pdn.odb
+```
 
 ### Screenshot 5: PDN Layout
 

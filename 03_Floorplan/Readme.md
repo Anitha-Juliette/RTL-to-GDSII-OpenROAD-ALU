@@ -174,10 +174,6 @@ The total estimated power is 91.4 µW.
 
 These values are floorplanning-stage estimates and should not be interpreted as post-routing or measured silicon power.
 
-### Screenshot 4: Power Report
-
-![Power Report](screenshots/04_floorplan_power_report.png)
-
 **Detailed report:** [2_floorplan_final.rpt](reports/2_floorplan_final.rpt)
 
 ## 7. Power Distribution Network (PDN) Analysis
@@ -366,10 +362,6 @@ OpenROAD reported that all shapes associated with both VDD and VSS are connected
 ### Screenshot 5: PDN Layout
 
 ![PDN Layout](screenshots/05_pdn_vdd_vss.png)
-
-### Screenshot 6: Metal Layer Analysis
-
-![PDN Metal Layers](screenshots/06_pdn_metal_layers.png)
 
 ## 8. Floorplanning Summary
 

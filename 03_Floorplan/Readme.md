@@ -138,7 +138,6 @@ The reported arrival time is 4.37 ns, with a slack of 5.54 ns.
 
 **Detailed report:** 2_floorplan_final.rpt
 </> Markdown
-
 ==========================================================================
 floorplan final report_tns
 --------------------------------------------------------------------------

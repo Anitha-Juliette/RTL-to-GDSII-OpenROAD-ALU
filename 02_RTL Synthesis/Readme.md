@@ -39,12 +39,12 @@ cat reports/sky130hd/alu8/base/synth_stat.txt
 ## 5. Generated Files
 
 **Reports:**
-- `synth_stat.txt` – Synthesis statistics.
-- `synth_check.txt` – Synthesis checks.
+- [synth_stat.txt](reports/synth_stat.txt) – Synthesis statistics.
+- [synth_check.txt](reports/synth_check.txt) – Synthesis checks.
 
 **Results:**
-- `1_2_yosys.v` – Synthesized Verilog netlist.
-- `1_synth.odb` – Synthesis database.
+- [1_2_yosys.v](results/1_2_yosys.v) – Synthesized Verilog netlist.
+- [1_synth.odb](results/1_synth.odb) – Synthesis database.
 
 ## 6. Observation
 

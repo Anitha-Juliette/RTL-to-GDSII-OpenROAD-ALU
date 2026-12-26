@@ -2,6 +2,13 @@
 
 Global placement was performed as part of the OpenROAD placement stage to determine the approximate physical locations of standard cells while considering placement and timing objectives.
 
+## Command Executed
+
+```bash
+cd ~/OpenROAD-flow-scripts/flow
+
+make DESIGN_CONFIG=./designs/sky130hd/alu8/config.mk place
+```
 ```text
 openroad -gui
 ```

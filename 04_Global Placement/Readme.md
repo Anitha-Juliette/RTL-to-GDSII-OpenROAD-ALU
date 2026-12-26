@@ -11,7 +11,7 @@ read_db results/sky130hd/alu8/base/3_place.odb
 
 **Report:** [3_global_place.rpt](reports/3_global_place.rpt)
 
-### Screenshot 1: Global Placement
+### Global Placement
 
 ![Global Placement](screenshots/final_placement.png)
 

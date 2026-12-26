@@ -37,8 +37,15 @@ export SDC_FILE      = $(DESIGN_HOME)/$(PLATFORM)/$(DESIGN_NICKNAME)/constraint.
 export CORE_UTILIZATION = 40
 export PLACE_DENSITY_LB_ADDON = 0.20
 ```
+## 3. Command Executed
 
-## 3. Floorplanning Database
+```bash
+cd ~/OpenROAD-flow-scripts/flow
+
+make DESIGN_CONFIG=./designs/sky130hd/alu8/config.mk floorplan
+```
+
+## 4. Floorplanning Database
 
 The floorplanning results are available in the following directory:
 
@@ -65,7 +72,7 @@ openroad -gui
 read_db results/sky130hd/alu8/base/2_floorplan.odb
 ```
 
-### Screenshot 1: Floorplan Layout
+### Floorplan Layout
 
 ![Floorplan Layout](screenshots/01_floorplan_layout.png)
 
@@ -73,7 +80,7 @@ read_db results/sky130hd/alu8/base/2_floorplan.odb
 
 The floorplan view provides a physical representation of the design. It allows inspection of the placement region and the physical arrangement of the design elements.
 
-## 4. Design Area and Utilization Analysis
+## 5. Design Area and Utilization Analysis
 
 The following command was executed in the OpenROAD Tcl console:
 
@@ -102,11 +109,11 @@ The utilization value indicates the proportion of the available placement region
 
 The reported utilization of 44% is the result obtained from the inspected floorplan database. It is distinct from the 40% target core utilization specified in the configuration.
 
-### Screenshot 2: Design Area Report
+### Design Area Report
 
 ![Design Area](screenshots/02_floorplan_design_area.png)
 
-## 5. Timing Analysis
+## 6. Timing Analysis
 
 The floorplanning timing report was examined from:
 
@@ -144,7 +151,7 @@ The reported arrival time is 4.37 ns, with a slack of 5.54 ns.
 
 **Detailed report:** [2_floorplan_final.rpt](reports/2_floorplan_final.rpt)
 
-## 6. Power Analysis
+## 7. Power Analysis
 
 The power estimation results are available in the floorplanning timing report.
 
@@ -182,7 +189,7 @@ These values are floorplanning-stage estimates and should not be interpreted as 
 
 **Detailed report:** [2_floorplan_final.rpt](reports/2_floorplan_final.rpt)
 
-## 7. Power Distribution Network (PDN) Analysis
+## 8. Power Distribution Network (PDN) Analysis
 
 The PDN was examined using the OpenROAD database after power distribution network generation.
 
@@ -192,7 +199,7 @@ The database used for this analysis was:
 results/sky130hd/alu8/base/2_4_floorplan_pdn.odb
 ```
 
-### 7.1 Supply Net Identification
+### 8.1 Supply Net Identification
 
 The following Tcl commands were executed:
 
@@ -219,7 +226,7 @@ Net: VSS  Type: GROUND
 
 The OpenROAD database identifies VDD as the power supply net and VSS as the ground reference net.
 
-### 7.2 Special-Wire Object and Box Analysis
+### 8.2 Special-Wire Object and Box Analysis
 
 The number of special-wire objects was examined using:
 
@@ -274,7 +281,7 @@ VSS special-wire box count: 140
 
 The OpenROAD database contains one special-wire object for each supply net. The objects contain multiple special-wire boxes (`dbSBox` objects), which represent geometric components of the power distribution network.
 
-### 7.3 Metal Layer Identification
+### 8.3 Metal Layer Identification
 
 The metal layers used by VDD were extracted using:
 
@@ -328,7 +335,7 @@ met1 met2 met3 met4 met5
 
 Both VDD and VSS power distribution networks use all five SKY130HD routing metal layers: met1, met2, met3, met4 and met5.
 
-### 7.4 PDN Connectivity Verification
+### 8.4 PDN Connectivity Verification
 
 The connectivity of the power distribution network was checked using:
 
@@ -351,7 +358,7 @@ check_power_grid -net VSS -floorplanning
 
 OpenROAD reported that all shapes associated with both VDD and VSS are connected at the floorplanning stage. This verifies the connectivity of the generated power distribution network according to the floorplanning-stage check.
 
-### 7.5 Consolidated PDN Results
+### 8.5 Consolidated PDN Results
 
 | Parameter | VDD | VSS |
 |---|---:|---:|
@@ -372,11 +379,11 @@ openroad -gui
 read_db results/sky130hd/alu8/base/2_4_floorplan_pdn.odb
 ```
 
-### Screenshot 5: PDN Layout
+### PDN Layout
 
 ![PDN Layout](screenshots/05_pdn_vdd_vss.png)
 
-## 8. Floorplanning Summary
+## 9. Floorplanning Summary
 
 The floorplanning stage of the 8-bit registered ALU was examined using the OpenROAD physical design database and reports.
 

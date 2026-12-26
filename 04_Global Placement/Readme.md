@@ -3,6 +3,7 @@
 Global placement was performed as part of the OpenROAD placement stage to determine the approximate physical locations of standard cells while considering placement and timing objectives.
 
 **Report:** [3_global_place.rpt](reports/3_global_place.rpt)
+**Result:** [final_placement.png](results/final_placement.png)
 
 ### 4.1 Timing Analysis
 

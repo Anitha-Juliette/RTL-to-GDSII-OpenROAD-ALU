@@ -11,7 +11,9 @@ read_db results/sky130hd/alu8/base/3_place.odb
 
 **Report:** [3_global_place.rpt](reports/3_global_place.rpt)
 
-**Result:** [final_placement.png](screenshots/final_placement.png)
+### Screenshot 1: Global Placement
+
+![Global Placement](screenshots/final_placement.png)
 
 ### 4.1 Timing Analysis
 

@@ -227,7 +227,23 @@ The global-routing report estimated the following power distribution:
 
 These are tool-based power estimates, not measured silicon power values.
 
-## 10. Conclusion
+## 10. Generated Files
+
+### Reports
+- [5_global_route.rpt](reports/5_global_route.rpt)
+
+### Screenshots
+![global_route_layout](screenshots/global_route_layout.png)
+![global_route_guides](screenshots/global_route_guides.png)
+![global_route_clock_network](screenshots/global_route_clock_network.png)
+
+### OpenROAD Results
+
+- `4_1_cts.odb`
+- `4_cts.odb`
+- `4_cts.sdc`
+
+## 11. Conclusion
 
 The ALU8 design successfully completed the Global Routing stage using the OpenROAD Flow Scripts.
 

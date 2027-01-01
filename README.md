@@ -26,12 +26,12 @@ RTL-to-GDSII-OpenROAD-ALU/
 ├── 05_Detailed_Placement/
 │   ├── README.md
 │   ├── reports/
-├── 05_Clock_Tree_Synthesis/
+├── 06_Clock_Tree_Synthesis/
 ├── README.md
 │   ├── reports/
 │   └── screenshots/
 │   └── GUI Guide-Clock Tree Inspection in OpenROAD.md
-├── 06_Global_Routing/
+├── 07_Global_Routing/
 ├── README.md
 ├── reports/
 │   └── 5_global_route.rpt

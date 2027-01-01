@@ -61,7 +61,4 @@ RTL-to-GDSII-OpenROAD-ALU/
     ├── 6_final.sdc
     ├── 6_final.spef
     └── 6_final.v
-├── RTL/
-├── Constraints/
-└── Scripts/
 ```

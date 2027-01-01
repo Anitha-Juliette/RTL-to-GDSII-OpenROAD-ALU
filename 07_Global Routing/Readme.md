@@ -230,6 +230,7 @@ These are tool-based power estimates, not measured silicon power values.
 ## 10. Generated Files
 
 ### Reports
+
 - [5_global_route.rpt](reports/5_global_route.rpt)
 
 ### Screenshots

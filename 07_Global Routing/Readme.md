@@ -79,13 +79,6 @@ The global routing stage completed successfully.
 | Worst negative slack (WNS) | 0.00 ns |
 
 The reported utilization is the utilization at the global-routing stage; it need not equal the target utilization specified in the configuration file.
-Reports :
-- [global_route_layout](results/5_global_route.rpt)
-
-Screenshots :
-![global_route_layout](screenshots/global_route_layout.png)
-![global_route_guides](screenshots/global_route_guides.png)
-![global_route_clock_network](screenshots/global_route_clock_network.png)
 
 ## 5. Timing Analysis
 

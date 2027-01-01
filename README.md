@@ -40,6 +40,12 @@ RTL-to-GDSII-OpenROAD-ALU/
     ├── global_route_guides.png
     └── global_route_clock_network.png
 ├── 07_Detailed_Routing/
+├── README.md
+├── reports/
+│   └── 5_route_drc.rpt
+└── screenshots/
+    ├── detailed_route_metal_layers.png
+    └── final_routed_design.png
 ├── 08_GDSII_Generation/
 ├── RTL/
 ├── Constraints/

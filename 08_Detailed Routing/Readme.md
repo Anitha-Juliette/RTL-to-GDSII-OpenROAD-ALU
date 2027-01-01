@@ -155,6 +155,7 @@ The generated report was:
 ```text
 reports/sky130hd/alu8/base/5_route_drc.rpt
 ```
+-[Final routed design](reports/5_route_drc.rpt)
 
 The report file was empty (zero lines), consistent with the router's final zero-violation result.
 

@@ -227,15 +227,17 @@ These are tool-based power estimates, not measured silicon power values.
 - [5_global_route.rpt](reports/5_global_route.rpt)
 
 ### Screenshots
+#### global_route_layout
 ![global_route_layout](screenshots/global_route_layout.png)
+#### global_route_guides
 ![global_route_guides](screenshots/global_route_guides.png)
+#### global_route_clock_network
 ![global_route_clock_network](screenshots/global_route_clock_network.png)
 
 ### OpenROAD Results
 
-- `4_1_cts.odb`
-- `4_cts.odb`
-- `4_cts.sdc`
+- `5_1_grt.odb`
+- `5_1_grt.sdc`
 
 ## 11. Conclusion
 

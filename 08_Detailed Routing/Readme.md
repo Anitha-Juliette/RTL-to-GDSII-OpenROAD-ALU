@@ -171,7 +171,7 @@ This view illustrates the metal interconnections and vias created during detaile
 
 ### Final Routed Design
 
-![Final routed ALU8 design](screenshots/final_routed_design.png)
+![Final routed ALU8 design](screenshots/final_route_layout.png)
 
 This view shows the final routed design after filler-cell insertion.
 

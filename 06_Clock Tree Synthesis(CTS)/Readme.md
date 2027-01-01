@@ -6,6 +6,21 @@ Clock Tree Synthesis (CTS) is performed to distribute the clock signal from the 
 
 CTS was performed using the OpenROAD flow for the 8-bit registered ALU design targeting the SKY130HD standard-cell library.
 
+## Command Executed
+
+```bash
+cd ~/OpenROAD-flow-scripts/flow
+
+make DESIGN_CONFIG=./designs/sky130hd/alu8/config.mk cts
+```
+```text
+openroad -gui
+```
+```text
+read_db results/sky130hd/alu8/base/4_cts.odb
+```
+
+
 ## 2. Clock Tree Structure
 
 The Clock Tree Viewer was used to inspect the clock network after CTS.

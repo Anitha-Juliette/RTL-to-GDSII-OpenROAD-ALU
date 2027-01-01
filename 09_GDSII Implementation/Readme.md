@@ -298,10 +298,6 @@ This provides graphical access to the final physical-design database.
 
 ![Final OpenROAD layout](screenshots/final_openroad_layout.png)
 
-#### KLayout Visualization
-
-![Final KLayout view](screenshots/final_klayout_view.png)
-
 ## 11. Conclusion
 
 The finishing stage of the 8-bit registered ALU implementation was completed successfully using OpenROAD Flow Scripts and the SKY130HD platform.

@@ -79,6 +79,13 @@ The global routing stage completed successfully.
 | Worst negative slack (WNS) | 0.00 ns |
 
 The reported utilization is the utilization at the global-routing stage; it need not equal the target utilization specified in the configuration file.
+Reports :
+- [global_route_layout](results/5_global_route.rpt)
+
+Screenshots :
+![global_route_layout](screenshots/global_route_layout.png)
+![global_route_guides](screenshots/global_route_guides.png)
+![global_route_clock_network](screenshots/global_route_clock_network.png)
 
 ## 5. Timing Analysis
 
@@ -219,27 +226,6 @@ The global-routing report estimated the following power distribution:
 | **Total** | **160 µW** | **100% approximately** |
 
 These are tool-based power estimates, not measured silicon power values.
-
-## 9. Screenshots
-
-The following screenshots are included to document the global-routing stage.
-
-```text
-06_Global_Routing/
-├── README.md
-├── reports/
-│   └── 5_global_route.rpt
-└── screenshots/
-    ├── global_route_layout.png
-    ├── global_route_guides.png
-    └── global_route_clock_network.png
-```
-
-Suggested screenshot contents:
-
-1. **global_route_layout.png** – Overall ALU8 layout after global routing.
-2. **global_route_guides.png** – Routing guides displayed in the OpenROAD GUI.
-3. **global_route_clock_network.png** – Clock network visible in the global-routing database.
 
 ## 10. Conclusion
 

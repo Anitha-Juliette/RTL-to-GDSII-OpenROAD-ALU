@@ -101,7 +101,7 @@ The post-CTS timing report shows positive worst slack of 4.99 ns, with zero setu
 
 ### Reports
 
-![4_cts_final.rpt](reports/4_cts_final.rpt)
+- [4_cts_final.rpt](reports/4_cts_final.rpt)
 
 ### Screenshots
 

@@ -28,6 +28,13 @@ RTL-to-GDSII-OpenROAD-ALU/
 │   ├── reports/
 ├── 05_Clock_Tree_Synthesis/
 ├── 06_Global_Routing/
+├── README.md
+├── reports/
+│   └── 5_global_route.rpt
+└── screenshots/
+    ├── global_route_layout.png
+    ├── global_route_guides.png
+    └── global_route_clock_network.png
 ├── 07_Detailed_Routing/
 ├── 08_GDSII_Generation/
 ├── RTL/

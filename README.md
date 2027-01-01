@@ -49,12 +49,11 @@ RTL-to-GDSII-OpenROAD-ALU/
 ├── ## 09_GDSII_Generation/
 ├── README.md
 ├── reports/
-│   └── finish_report.log
+│   └── 6_finish.rpt
 ├── screenshots/
 │   ├── final_gds_layout.png
 │   ├── final_gds_metal_layers.png
 │   ├── final_openroad_layout.png
-│   └── final_klayout_view.png
 └── outputs/
     ├── 6_final.gds
     ├── 6_final.def

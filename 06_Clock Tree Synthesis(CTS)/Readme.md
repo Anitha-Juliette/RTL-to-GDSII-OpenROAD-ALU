@@ -105,7 +105,7 @@ The post-CTS timing report shows positive worst slack of 4.99 ns, with zero setu
 
 ### Screenshots
 
-- [Complete Clock Network](screenshots/cts_complete_clock_network.png)
+![Complete Clock Network](screenshots/cts_complete_clock_network.png)
 
 ### OpenROAD Results
 
